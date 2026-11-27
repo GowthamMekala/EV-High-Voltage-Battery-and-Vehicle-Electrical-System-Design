@@ -1,0 +1,37 @@
+EV SYSTEMS ENGINEERING PORTFOLIO — INTERVIEW NOTES
+
+1. What does the project demonstrate?
+It demonstrates a conceptual systems-engineering workflow: requirements, calculations, architecture, interfaces, drawings, registers, traceability and verification planning.
+
+2. Why is the battery nominal voltage calculated as 96 × 3.65 V?
+For a series string, cell voltages add. This gives 350.4 V nominal for the illustrative 96-series arrangement. Actual operating voltage varies with cell state, temperature, load and chemistry.
+
+3. Why does pack capacity become 170 Ah in 2P?
+Parallel cell capacities add: 2 × 85 Ah = 170 Ah, assuming identical illustrative cells and an idealized arrangement.
+
+4. Why is nominal energy approximately 59.6 kWh?
+Energy in kWh is nominal voltage × capacity in Ah / 1000: 350.4 × 170 / 1000 = 59.568 kWh. This is nominal arithmetic, not usable-energy validation.
+
+5. Why is an inverter needed?
+The battery provides DC. The traction inverter converts DC into controlled electrical output suitable for the traction motor. The motor interface is represented conceptually as three-phase AC.
+
+6. Why is an OBC needed for AC charging?
+The battery stores energy electrochemically and uses a DC battery-side charging path. The OBC converts incoming AC charging energy into controlled DC. DC fast charging generally performs the main AC-to-DC conversion in external charging equipment; the exact vehicle-side interface is architecture-dependent.
+
+7. What does the DC/DC converter do?
+It converts the vehicle's HV DC supply to a lower-voltage DC supply used by LV electrical loads.
+
+8. What is the role of the BMS?
+It monitors battery parameters such as cell/group voltage, temperature and pack current, estimates battery state, and exchanges relevant status/control information with other systems. Exact functions depend on requirements and implementation.
+
+9. Why use unique IDs in a BOM and interface register?
+IDs allow engineers to track each item consistently across drawings, requirements, calculations, change records and verification evidence.
+
+10. Why are cable sizes marked TBD?
+A cable cannot be selected from a simple nominal current alone. Selection needs defined load cases, duty cycle, voltage drop, thermal environment, installation, derating, insulation, protection coordination and applicable standards.
+
+11. What is the most important limitation of this portfolio?
+It is conceptual. It does not contain validated component selections, detailed safety analysis, physical validation, regulatory compliance evidence or construction-ready information.
+
+12. What would you do next in a real engineering programme?
+Baseline requirements, define vehicle-level use cases and operating envelopes, select architecture options, perform detailed electrical/thermal/fault studies, obtain supplier data, complete safety and standards assessments, and create controlled verification evidence.
